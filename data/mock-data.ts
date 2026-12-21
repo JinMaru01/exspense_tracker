@@ -17,4 +17,5 @@ export const mockCategories: Category[] = [
   { id: "6", name: "Healthcare", color: "#ec4899", icon: "🏥" },
   { id: "7", name: "Education", color: "#06b6d4", icon: "📚" },
   { id: "8", name: "Travel", color: "#84cc16", icon: "✈️" },
+  { id: "9", name: "Sport", color: "#f97316", icon: "🏃" },
 ]
