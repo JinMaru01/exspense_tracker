@@ -15,4 +15,5 @@ export const defaultCategories: Category[] = [
   { id: "10", name: "Transfer", color: "#6366f1", icon: "💸" },
   { id: "11", name: "Income/Deposit", color: "#22c55e", icon: "💰" },
   { id: "12", name: "Fees/Withdrawal", color: "#ef4444", icon: "🏧" },
+  { id: "13", name: "Sport", color: "#f97316", icon: "🏃" },
 ]
